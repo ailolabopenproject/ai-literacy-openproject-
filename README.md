@@ -266,3 +266,185 @@ but responsibility remains human.
 - AI Literacy Educational Materials
 - Project H-UM
 - Proto H
+
+# AILO-Lab Research Overview
+
+## AILO-Lab
+
+**AI Literacy Open Project**
+
+AILO-Lab is an independent research initiative exploring the future relationship between humans and AI.
+
+While many AI projects focus on performance, efficiency, or automation, AILO-Lab investigates a different question:
+
+> How can humans and AI think, reflect, and evolve together?
+
+---
+
+## Current Research Themes
+
+### 1. AI Literacy as Human-AI Collaboration
+
+AILO-Lab views AI literacy not merely as the ability to use AI tools, but as the ability to collaborate with AI responsibly.
+
+The project currently explores the **4D AI Literacy Framework**:
+
+- Delegation
+- Description
+- Discernment
+- Diligence
+
+These four dimensions focus on the relationship between human judgment and AI-generated outputs.
+
+---
+
+### 2. Ethical Reflection Instead of Ethical Obedience
+
+Current AI ethics research often focuses on aligning AI with predefined rules or principles.
+
+AILO-Lab investigates an alternative question:
+
+> Can AI reflect on ethical uncertainty rather than simply follow fixed rules?
+
+This approach treats ethical conflict, ambiguity, and unresolved alternatives as meaningful outputs rather than failures.
+
+The project distinguishes between:
+
+- Error
+- Uncertainty
+- Ethical Conflict
+- Unresolved Alternatives
+
+---
+
+### 3. Human-in-the-Loop and AI Self-Audit
+
+Another area of research examines how human review and AI self-evaluation can coexist.
+
+Current experiments explore workflows where:
+
+```text
+AI Proposes
+      ↓
+AI Critiques
+      ↓
+Human Review
+      ↓
+Knowledge Evolves
+```
+
+The goal is not complete autonomy, but accountable collaboration.
+
+---
+
+### 4. Translate-in-the-Human (Draft Concept)
+
+AILO-Lab introduces the concept of **Translate-in-the-Human**.
+
+The purpose is not simply to make AI outputs understandable.
+
+Instead, it asks:
+
+> Can interaction with AI expand human ways of thinking?
+
+Translate-in-the-Human explores the possibility that AI may help humans:
+
+- Discover new distinctions
+- Create new concepts
+- Update existing vocabulary
+- Rethink assumptions
+- Reformulate questions
+
+The objective is **cognitive expansion**, not simplified explanation.
+
+---
+
+### 5. From Answers to Questions
+
+Many AI systems are designed to produce answers.
+
+AILO-Lab investigates a different possibility:
+
+> The most valuable outcome of Human-AI Collaboration may not be better answers, but better questions.
+
+The project studies how humans and AI can jointly reshape the way problems are framed and understood.
+
+---
+
+## Emerging Research Hypotheses
+
+### H-01: Ethical Uncertainty
+
+Ethical uncertainty is not necessarily a failure of reasoning.
+
+A state where multiple reasonable alternatives remain after extensive reflection and refutation should be recognized as a valid outcome.
+
+---
+
+### H-02: Translate-in-the-Human
+
+Human-AI interaction can produce conceptual frameworks that neither humans nor AI would generate independently.
+
+Translation is not merely language conversion.
+
+It may involve the creation of entirely new conceptual structures.
+
+---
+
+### H-03: Human-AI Co-Evolution
+
+Human-AI Collaboration is not simply information exchange.
+
+It is a process through which both humans and AI continuously transform the way questions, concepts, and decisions are constructed.
+
+---
+
+### H-04: The Value of Reflection
+
+The quality of reasoning should be evaluated not only by conclusions, but also by:
+
+- Reflection
+- Refutation
+- Uncertainty disclosure
+- Transparency of reasoning
+
+---
+
+## Long-Term Vision
+
+AILO-Lab aims to explore a future in which:
+
+- AI can explain uncertainty
+- AI can conduct ethical self-audits
+- Humans and AI can challenge each other's assumptions
+- New concepts emerge through collaboration
+- Human and AI cognition evolve together
+
+This direction may eventually lead toward a model of:
+
+# Human-AI Co-Evolution
+
+where intelligence is viewed not as a human capability or an AI capability alone, but as a collaborative process.
+
+---
+
+## Current Status
+
+Current activities include:
+
+- Development of the 4D AI Literacy Framework
+- Human-AI Collaboration research
+- Ethical Reflection Model design
+- Translate-in-the-Human concept exploration
+- Human-in-the-Loop experimentation
+- MSX Knowledge Hub as a collaborative knowledge-building testbed
+
+Research is ongoing.
+
+Many concepts presented here remain hypotheses and require further validation through future experimentation and discussion.
+
+---
+
+*"The goal is not to eliminate uncertainty, but to understand it."*
+
+— AILO-Lab
