@@ -202,6 +202,8 @@ Forward Flowへ戻る
 
 System skyclad（システム・スカイクラッド）は、4D AI Literacy Frameworkを対話型AIコミュニケーターとして実装する実験プロジェクトである。対話相手は研究者キャラクターのJohanna Tyter（ヨハンナ・タイター）。
 
+![Johanna Tyter 設定資料](images/johanna-tyter-setting-sheet.jpg)
+
 設計の核は、独自の推論モデルと倫理モデルである。
 
 - 事実と推測を分けて述べる（Discernment）
