@@ -437,7 +437,6 @@ Current activities include:
 - Ethical Reflection Model design
 - Translate-in-the-Human concept exploration
 - Human-in-the-Loop experimentation
-- MSX Knowledge Hub as a collaborative knowledge-building testbed
 
 Research is ongoing.
 
