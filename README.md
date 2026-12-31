@@ -447,3 +447,13 @@ Many concepts presented here remain hypotheses and require further validation th
 *"The goal is not to eliminate uncertainty, but to understand it."*
 
 — AILO-Lab
+
+
+## 実装・関連ツール
+
+「AIに任せる前の点検」をテーマにした姉妹ツールです。
+
+- [OHAYOチェック](https://github.com/ailolabopenproject/ohayo-check) — 会話の前に、AIの指示やメモリが矛盾・重複・期限切れで散らかっていませんか。健康診断書の形で点検し、掃除は承認してから行います。
+- [Prompt Cleaner](https://github.com/ailolabopenproject/prompt-cleaner) — プロンプトを直すたびに古い指示が残って矛盾していませんか。重複・矛盾・デッドコードを、自動削除せず確認候補として出します。
+- [Between Cuts](https://github.com/ailolabopenproject/between-cuts) — カットとカットの間で、髪色や小道具が変わっていませんか。複数カットの継続性の破綻を生成前に見つけます。
+- [Unlimited Skills Workshop](https://github.com/ailolabopenproject/unlimited-skills-workshop) — skillを入れたいけど、どれを選べばいいか分かりませんか。「無駄のない80%」の最小構成と、不採用リスト・残り20%の代償を示します。
